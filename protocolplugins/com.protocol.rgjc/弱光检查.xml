@@ -1,0 +1,49 @@
+<command
+    id="command281780644876239"
+    name="弱光检查"
+    classname="rgjc"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="13EE"
+    input_path="项目1,综合实时控制分系统,综合实时控制软件"
+    byte="4"
+    timestamp="1780644876239"
+    type="专用指令"
+    sign="B09"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.11"
+    receive_port="8000"
+    serial_name=""
+    baud_rate=""
+    data_bit=""
+    stop_position=""
+    check_digit=""
+    flow_control=""
+
+    link_app="项目1,照明光源分系统,照明光源主控制器"
+    link_type="发"
+    link_sign="3309"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.51"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate="1200"
+    link_data_bit="5"
+    link_stop_position="1"
+    link_check_digit="无校验"
+    link_flow_control="无控制"
+  >
+    <request>
+      <field name="弱光检查" id="id1778740630215" retention="false" datatype="uint32" value="" display="bit"><field name="检查步骤" id="id1778740644751" retention="false" datatype="uint8" value="" display="int" bitpos="0" bitlen="8"></field><field name="控制动作" id="id1778740644927" retention="false" datatype="uint8" value="" display="int" bitpos="8" bitlen="8"></field></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

@@ -1,0 +1,7 @@
+﻿Plugin-SymbolicName: com.protocol.fxtsxdkz
+Plugin-ActivationPolicy: eager
+Plugin-Version: 1.0.0
+Plugin-Name: com.protocol.fxtsxdkz
+Plugin-Copyright:Inc.
+Plugin-Vendor:
+Require-Plugin: rx.service.eventadmin

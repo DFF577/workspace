@@ -1,0 +1,7 @@
+﻿Plugin-SymbolicName: com.protocol.yxms
+Plugin-ActivationPolicy: eager
+Plugin-Version: 1.0.0
+Plugin-Name: com.protocol.yxms
+Plugin-Copyright:Inc.
+Plugin-Vendor:
+Require-Plugin: rx.service.eventadmin

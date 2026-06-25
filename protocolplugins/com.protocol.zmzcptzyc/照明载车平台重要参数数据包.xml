@@ -1,0 +1,49 @@
+<command
+    id="command351780644900736"
+    name="照明载车平台重要参数数据包"
+    classname="zmzcptzyc"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="4EE7"
+    input_path="项目1,照明载车平台分系统,照明载车平台主控制器软件"
+    byte="68"
+    timestamp="1780644900736"
+    type="专用指令"
+    sign="C909"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.201"
+    receive_port="8000"
+    serial_name=""
+    baud_rate="1200"
+    data_bit="5"
+    stop_position="1"
+    check_digit="无校验"
+    flow_control="无控制"
+
+    link_app="项目1,综合实时控制分系统,综合实时控制软件"
+    link_type="发"
+    link_sign="B09"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.11"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="时间戳" id="id1779257495459" retention="false" datatype="uint64" value="" display="int"></field><field name="主动减振设备状态" id="id1779257495619" retention="false" datatype="uint8" value="" display="int"></field><field name="AXP舱盖状态" id="id1779257495763" retention="false" datatype="uint8" value="" display="int"></field><field name="大气舱盖状态" id="id1779257495923" retention="false" datatype="uint8" value="" display="int"></field><field name="气象舱盖状态" id="id1779257496067" retention="false" datatype="uint8" value="" display="int"></field><field name="悬架调平/恢复状态" id="id1779257496228" retention="false" datatype="uint8" value="" display="int"></field><field name="平台解锁/加固状态" id="id1779257496371" retention="false" datatype="uint8" value="" display="int"></field><field name="支腿展开/撤收状态" id="id1779257496523" retention="false" datatype="uint8" value="" display="int"></field><field name="电池包状态" id="id1779257496675" retention="false" datatype="uint8" value="" display="int"></field><field name="舱1温度" id="id1779257496819" retention="false" uint="℃" datatype="float" display="float" value="" enum=""></field><field name="舱1湿度" id="id1779257496979" retention="false" uint="%" datatype="float" display="float" value=""></field><field name="舱2温度1" id="id1779257497139" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱2温度2" id="id1779257497283" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱2温度3" id="id1779257497443" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱2温度4" id="id1779257497635" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱2湿度" id="id1779257497763" retention="false" uint="%" datatype="float" display="float" value=""></field><field name="舱3温度" id="id1779257497931" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱4温度" id="id1779257498083" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="环控状态" id="id1779257498251" retention="false" datatype="uint64" value="" display="bit"><field name="舱1温度状态" id="id1779257841683" retention="false" datatype="uint8" value="" display="enum" enum="正常:1;异常:2" bitpos="0" bitlen="8"></field><field name="舱2温度状态" id="id1779257841861" retention="false" datatype="uint8" value="" display="enum" enum="正常:1;异常:2" bitpos="8" bitlen="8"></field><field name="舱1湿度" id="id1779257842067" retention="false" datatype="uint8" value="" display="enum" enum="正常:1;异常:2" bitpos="16" bitlen="8"></field><field name="舱2湿度" id="id1779257842475" retention="false" datatype="uint8" value="" display="enum" enum="正常:1;异常:2" bitpos="24" bitlen="8"></field><field name="舱3温度状态" id="id1779257842707" retention="false" datatype="uint8" value="" display="enum" enum="正常:1;异常:2" bitpos="32" bitlen="8"></field><field name="舱4温度状态" id="id1779257843051" retention="false" datatype="uint8" value="" display="enum" enum="正常:1;异常:2" bitpos="40" bitlen="8"></field><field name="环控开关状态" id="id1779257843339" retention="false" datatype="uint8" value="" display="enum" enum="正常:1;异常:2" bitpos="48" bitlen="8"></field><field name="环控到位状态" id="id1779257843867" retention="false" datatype="uint8" value="" display="enum" enum="正常:1;异常:2" bitpos="56" bitlen="8"></field></field><field name="剩余燃油量" id="id1779257498411" retention="false" uint="" datatype="uint32" value="" display="bit"><field name="1PU1燃油量" id="id1779258009203" retention="false" datatype="uint16" value="" display="int" enum="" uint="%" bitpos="0" bitlen="16"></field><field name="1PU2燃油量" id="id1779258009412" retention="false" datatype="uint16" value="" display="int" uint="%" bitpos="16" bitlen="16"></field></field><field name="底盘电池电量SOC" id="id1779257498579" retention="false" uint="%" datatype="uint16" value="" display="int"></field><field name="主动减振设备状态" id="id1779257498739" retention="false" datatype="uint8" value="" display="enum" enum="下电状态:1;本控:2;程控:3"></field><field name="环控总故障" id="id1779257498923" retention="false" datatype="uint8" value="" display="enum" enum="无效:1;正常:2;异常:3"></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

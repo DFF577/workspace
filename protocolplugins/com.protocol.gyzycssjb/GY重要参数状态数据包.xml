@@ -1,0 +1,49 @@
+<command
+    id="command271780644874224"
+    name="GY重要参数状态数据包"
+    classname="gyzycssjb"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="144F"
+    input_path="项目1,照明光源分系统,照明光源主控制器"
+    byte="812"
+    timestamp="1780644874224"
+    type="专用指令"
+    sign="3309"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.51"
+    receive_port="8000"
+    serial_name=""
+    baud_rate="1200"
+    data_bit="5"
+    stop_position="1"
+    check_digit="无校验"
+    flow_control="无控制"
+
+    link_app="项目1,综合实时控制分系统,综合实时控制软件"
+    link_type="发"
+    link_sign="B09"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.11"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="时间戳" id="id1779258560988" retention="false" datatype="uint64" value="" display="int"></field><field name="照明JGCG状态数量" id="id1779258811580" retention="false" datatype="uint32" value="16" display="int"></field><field name="照明JGCG状态数组" id="id1779258562212" retention="false" display="array" datatype="uint64" value="16"><field name="照明JGCG状态" id="id1779258961916" retention="false" datatype="uint8" value="" display="enum" enum="离线:0;空闲:1;冷却:2;预CG:3;异常:4;稳定出光:5"></field></field><field name="指示光状态数量" id="id1779258818189" retention="false" datatype="uint32" value="16" display="int" enum=""></field><field name="指示光状态数组" id="id1779258562371" retention="false" display="array" datatype="uint64" value="16"><field name="指示光状态" id="id1779258962668" retention="false" enum="未出光:0;出光:1" datatype="uint8" value="" display="enum"></field></field><field name="是否具备照明JGCG条件数组" id="id1779258562531" retention="false" display="bit" datatype="uint16" value=""><field name="1路" id="id1779258963581" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="0" bitlen="1"></field><field name="2路" id="id1779259705948" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="1" bitlen="1"></field><field name="3路" id="id1779259706740" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="2" bitlen="1"></field><field name="4路" id="id1779259711261" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="3" bitlen="1"></field><field name="5路" id="id1779259711836" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="4" bitlen="1"></field><field name="6路" id="id1779259712004" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="5" bitlen="1"></field><field name="7路" id="id1779259712172" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="6" bitlen="1"></field><field name="8路" id="id1779259712332" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="7" bitlen="1"></field><field name="9路" id="id1779259712500" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="8" bitlen="1"></field><field name="10路" id="id1779259712668" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="9" bitlen="1"></field><field name="11路" id="id1779259712828" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="10" bitlen="1"></field><field name="12路" id="id1779259712988" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="11" bitlen="1"></field><field name="13路" id="id1779259713164" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="12" bitlen="1"></field><field name="14路" id="id1779259713348" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="13" bitlen="1"></field><field name="15路" id="id1779259714605" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="14" bitlen="1"></field><field name="16路" id="id1779259714780" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1" bitpos="15" bitlen="1"></field></field><field name="GY是否刹车" id="id1779258562675" retention="false" datatype="uint8" value="" display="enum" enum="未刹车:0;已刹车:1"></field><field name="整体出光状态" id="id1779258562827" retention="false" datatype="uint8" value="" display="enum" enum="未出光:0;出光:1"></field><field name="整体出光具备状态" id="id1779258562979" retention="false" datatype="uint8" value="" display="enum" enum="不具备:0;具备:1"></field><field name="触发方式" id="id1779258563147" retention="false" enum="内触发:0;外触发:1" datatype="uint8" value="" display="enum"></field><field name="预留" id="id1779258563275" retention="false" datatype="uint16" value="" display="bit" enum=""><field name="预留1" id="id1779260174564" retention="false" enum="" datatype="uint8" value="" display="int" bitpos="0" bitlen="8"></field><field name="预留2" id="id1779260174932" retention="false" datatype="uint8" value="" display="int" bitpos="8" bitlen="8"></field></field><field name="（JG器1-16）环境参数数量" id="id1779260214652" retention="false" datatype="uint32" value="1" display="int" enum=""></field><field name="（JG器1-16）环境参数数组" id="id1779258563419" retention="false" datatype="uint32" value="1" display="array" enum=""><field name="温度数量" id="id1779416138388" retention="false" datatype="uint32" value="16" display="int"></field><field name="温度数组" id="id1779260241941" retention="false" datatype="uint32" value="16" display="array" enum=""><field name="温度" id="id1779415831650" retention="false" datatype="float" display="float" value=""></field></field><field name="湿度数量" id="id1779416180026" retention="false" datatype="uint32" value="16" display="int"></field><field name="湿度数组" id="id1779260348901" retention="false" datatype="uint32" display="array" value="16"><field name="湿度" id="id1779416235324" retention="false" datatype="float" display="float" value=""></field></field><field name="voc数量" id="id1779416179538" retention="false" datatype="uint32" value="16" display="int"></field><field name="voc数组" id="id1779260348500" retention="false" datatype="uint32" display="array" value="16"><field name="voc" id="id1779416236370" retention="false" datatype="float" display="float" value=""></field></field><field name="洁净度数量" id="id1779416177739" retention="false" datatype="uint32" value="16" display="int"></field><field name="洁净度数组" id="id1779260643222" retention="false" datatype="uint32" display="array" value="16"><field name="洁净度" id="id1779416238106" retention="false" datatype="uint32" value="" display="int"></field></field><field name="压力数量" id="id1779416189658" retention="false" datatype="uint32" value="16" display="int"></field><field name="压力数组" id="id1779260662909" retention="false" datatype="int32" display="array" value="16"><field name="压力" id="id1779416240186" retention="false" datatype="float" display="float" value=""></field></field></field><field name="出光监测参数数量" id="id1779260741733" retention="false" datatype="uint32" value="1" display="int"></field><field name="出光监测参数数组" id="id1779258636916" retention="false" datatype="uint32" value="1" display="array"><field name="光轴位置数量" id="id1779416350043" retention="false" datatype="uint32" value="16" display="int"></field><field name="光轴位置数组" id="id1779260759197" retention="false" datatype="uint32" display="array" value="16"><field name="光轴位置" id="id1779416451315" retention="false" datatype="float" display="float" value=""></field></field><field name="功率数量" id="id1779416359227" retention="false" datatype="uint32" value="16" display="int"></field><field name="功率数组" id="id1779260759525" retention="false" datatype="uint32" display="array" value="16"><field name="功率" id="id1779416462235" retention="false" datatype="float" display="float" value=""></field></field><field name="晶体端面温度1数量" id="id1779416353172" retention="false" datatype="uint32" value="16" display="int"></field><field name="晶体端面温度1数组" id="id1779260763661" retention="false" datatype="uint32" display="array" value="16"><field name="晶体端面温度1" id="id1779416476482" retention="false" datatype="float" display="float" value=""></field></field><field name="晶体端面温度2数量" id="id1779416355170" retention="false" datatype="uint32" value="16" display="int"></field><field name="晶体端面温度2数组" id="id1779260763894" retention="false" datatype="uint32" display="array" value="16"><field name="晶体端面温度2" id="id1779416486779" retention="false" datatype="float" display="float" value=""></field></field><field name="psd_x值数量" id="id1779416356330" retention="false" datatype="uint32" value="16" display="int"></field><field name="psd_x值数组" id="id1779260765589" retention="false" datatype="uint32" display="array" value="16"><field name="psd_x值" id="id1779416503083" retention="false" datatype="float" display="float" value=""></field></field><field name="psd_y值数量" id="id1779416357642" retention="false" datatype="uint32" value="16" display="int"></field><field name="psd_y值数组" id="id1779260846327" retention="false" datatype="uint32" display="array" value="16"><field name="psd_y值" id="id1779416512587" retention="false" datatype="float" display="float" value=""></field></field></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

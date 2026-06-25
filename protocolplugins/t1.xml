@@ -1,0 +1,49 @@
+<command
+    id="command31780644799847"
+    name="t1"
+    classname="t1"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="100"
+    input_path="项目1,综合实时控制分系统,综合实时控制软件"
+    byte="NaN"
+    timestamp="1780644799848"
+    type="通用指令"
+    sign="B09"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.11"
+    receive_port="8000"
+    serial_name=""
+    baud_rate=""
+    data_bit=""
+    stop_position=""
+    check_digit=""
+    flow_control=""
+
+    link_app=""
+    link_type=""
+    link_sign=""
+    link_receive_type=""
+    link_receive_ip=""
+    link_receive_port=""
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="a" id="id1779327026745" retention="false" datatype="uint8" value="15" display="int"></field><field name="v" id="id1779327033233" retention="false" datatype="uint32" value="" display="int"></field><field name="c" id="id1779327044860" retention="false" datatype="uint8" value="16" display="array" enum=""><field name="cc" id="id1779327065001" retention="false" datatype="float" display="float" value="" enum=""></field></field><field name="rea" id="id1780196980977" retention="false" datatype="struct" value="CG控制指令|request" display="struct"></field>
+    </request>
+    <response>
+      <field name="大苏打" id="id1780038971529" retention="false" datatype="uint8" value="" display="int"></field>
+    </response>
+    <result>
+      
+    </result>
+  </command>

@@ -1,0 +1,7 @@
+﻿Plugin-SymbolicName: com.protocol.jdlckz
+Plugin-ActivationPolicy: eager
+Plugin-Version: 1.0.0
+Plugin-Name: com.protocol.jdlckz
+Plugin-Copyright:Inc.
+Plugin-Vendor:
+Require-Plugin: rx.service.eventadmin

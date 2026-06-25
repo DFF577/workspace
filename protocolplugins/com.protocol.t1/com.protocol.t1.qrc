@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/com.protocol.t1.1.0.0/META-INF">
+        <file>MANIFEST.MF</file>
+    </qresource>
+</RCC>

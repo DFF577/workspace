@@ -1,0 +1,49 @@
+<command
+    id="command11780644787879"
+    name="阶段流程控制指令"
+    classname="jdlckz"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="408"
+    input_path="项目1,综合实时控制分系统,综合实时控制软件"
+    byte="4"
+    timestamp="1780644787879"
+    type="通用指令"
+    sign="B09"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.11"
+    receive_port="8000"
+    serial_name=""
+    baud_rate=""
+    data_bit=""
+    stop_position=""
+    check_digit=""
+    flow_control=""
+
+    link_app=""
+    link_type=""
+    link_sign=""
+    link_receive_type=""
+    link_receive_ip=""
+    link_receive_port=""
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="阶段流程控制指令" id="id1778728720958" retention="false" datatype="uint32" value="" display="bit"><field name="阶段流程" id="id1778728734662" retention="false" datatype="uint8" value="" display="int" bitpos="0" bitlen="8"></field><field name="动作" id="id1778728734822" retention="false" datatype="uint8" value="" display="int" bitpos="8" bitlen="8"></field><field name="标校实验序号" id="id1778728750254" retention="false" datatype="uint8" value="" display="int" bitpos="16" bitlen="8"></field><field name="未定义" id="id1778728750406" retention="false" datatype="uint8" value="" display="int" bitpos="24" bitlen="8"></field></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

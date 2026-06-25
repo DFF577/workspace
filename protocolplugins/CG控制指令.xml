@@ -1,0 +1,49 @@
+<command
+    id="command01780644785087"
+    name="CG控制指令"
+    classname="cgkzzl"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="40A"
+    input_path="项目1,综合实时控制分系统,综合实时控制软件"
+    byte="4"
+    timestamp="1780644785087"
+    type="通用指令"
+    sign="B09"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.11"
+    receive_port="8000"
+    serial_name=""
+    baud_rate=""
+    data_bit=""
+    stop_position=""
+    check_digit=""
+    flow_control=""
+
+    link_app=""
+    link_type=""
+    link_sign=""
+    link_receive_type=""
+    link_receive_ip=""
+    link_receive_port=""
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="CG控制" id="id1778743151143" retention="false" datatype="uint32" value="" display="bit"><field name="CG类型" id="id1778743173991" retention="false" datatype="uint8" value="" display="int" bitpos="0" bitlen="8"></field><field name="动作" id="id1778743174142" retention="false" datatype="uint8" value="" display="int" bitpos="8" bitlen="8"></field><field name="结果反馈" id="id1778743183200" retention="false" datatype="uint8" value="" display="int" bitpos="16" bitlen="8"></field><field name="导引光出光挡位" id="id1778743201430" retention="false" datatype="uint8" value="" display="int" bitpos="24" bitlen="8"></field></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

@@ -1,0 +1,49 @@
+<command
+    id="command231780644850224"
+    name="照明载车电源重要参数状态包"
+    classname="zmzcdyzyc"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="4717"
+    input_path="项目1,照明载车电源分系统,照明载车电源软件"
+    byte="24"
+    timestamp="1780644850224"
+    type="专用指令"
+    sign="B509"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.181"
+    receive_port="8000"
+    serial_name=""
+    baud_rate="1200"
+    data_bit="5"
+    stop_position="1"
+    check_digit="无校验"
+    flow_control="无控制"
+
+    link_app="项目1,综合实时控制分系统,综合实时控制软件"
+    link_type="发"
+    link_sign="B09"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.11"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="时间戳" id="id1779256939475" retention="false" datatype="uint64" value="" display="int"></field><field name="分系统上下电状态" id="id1779256940867" retention="false" datatype="uint64" value="" display="bit"><field name="装备指控通信分系统" id="id1779257027723" retention="false" datatype="uint8" value="" display="enum" bitpos="0" bitlen="8" enum="已上电:1;已下电:2;故障:3"></field><field name="照明热管理分系统1" id="id1779257035523" retention="false" datatype="uint8" value="" display="enum" bitpos="8" bitlen="8" enum="已上电:1;已下电:2;故障:3"></field><field name="照明耦合分系统" id="id1779257035732" retention="false" datatype="uint8" value="" display="enum" bitpos="16" bitlen="8" enum="已上电:1;已下电:2;故障:3"></field><field name="照明GY分系统" id="id1779257040451" retention="false" datatype="uint8" value="" display="enum" bitpos="24" bitlen="8" enum="已上电:1;已下电:2;故障:3"></field><field name="照明载车平台分系统" id="id1779257040819" retention="false" datatype="uint8" value="" display="enum" bitpos="32" bitlen="8" enum="已上电:1;已下电:2;故障:3"></field><field name="大气与测量分系统" id="id1779257041283" retention="false" datatype="uint8" value="" display="enum" bitpos="40" bitlen="8" enum="已上电:1;已下电:2;故障:3"></field><field name="AXP分系统" id="id1779257048323" retention="false" datatype="uint8" value="" display="enum" bitpos="48" bitlen="8" enum="已上电:1;已下电:2;故障:3"></field><field name="照明热管理分系统2" id="id1779257048475" retention="false" datatype="uint8" value="" display="enum" bitpos="56" bitlen="8" enum="已上电:1;已下电:2;故障:3"></field></field><field name="热控上电通道状态" id="id1779256941034" retention="false" datatype="uint64" value="" display="bit" enum=""><field name="低温释热回路1" id="id1779257049571" retention="false" datatype="uint8" value="" display="enum" enum="闭合:1;断开:2" bitpos="0" bitlen="8"></field><field name="取热释冷回路1" id="id1779257049723" retention="false" datatype="uint8" value="" display="enum" enum="闭合:1;断开:2" bitpos="8" bitlen="8"></field><field name="低温释热回路2" id="id1779257049874" retention="false" datatype="uint8" value="" display="enum" enum="闭合:1;断开:2" bitpos="16" bitlen="8"></field><field name="取热释冷回路2" id="id1779257050034" retention="false" datatype="uint8" value="" display="enum" enum="闭合:1;断开:2" bitpos="24" bitlen="8"></field><field name="低温释热回路3" id="id1779257050203" retention="false" datatype="uint8" value="" display="enum" enum="闭合:1;断开:2" bitpos="32" bitlen="8"></field><field name="取热释冷回路3" id="id1779257051434" retention="false" datatype="uint8" value="" display="enum" enum="闭合:1;断开:2" bitpos="40" bitlen="8"></field><field name="低温释热回路4" id="id1779257051603" retention="false" datatype="uint8" value="" display="enum" enum="闭合:1;断开:2" bitpos="48" bitlen="8"></field><field name="取热释冷回路4" id="id1779257051811" retention="false" datatype="uint8" value="" display="enum" enum="闭合:1;断开:2" bitpos="56" bitlen="8"></field></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

@@ -1,0 +1,7 @@
+﻿Plugin-SymbolicName: com.protocol.xlctz
+Plugin-ActivationPolicy: eager
+Plugin-Version: 1.0.0
+Plugin-Name: com.protocol.xlctz
+Plugin-Copyright:Inc.
+Plugin-Vendor:
+Require-Plugin: rx.service.eventadmin

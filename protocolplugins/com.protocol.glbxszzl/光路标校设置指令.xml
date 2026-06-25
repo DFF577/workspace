@@ -1,0 +1,49 @@
+<command
+    id="command301780644886295"
+    name="光路标校设置指令"
+    classname="glbxszzl"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="1BBE"
+    input_path="项目1,综合实时控制分系统,综合实时控制软件"
+    byte="4"
+    timestamp="1780644886295"
+    type="专用指令"
+    sign="B09"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.11"
+    receive_port="8000"
+    serial_name=""
+    baud_rate=""
+    data_bit=""
+    stop_position=""
+    check_digit=""
+    flow_control=""
+
+    link_app="项目1,照明捕获跟踪发射分系统,AXP主控制器"
+    link_type="发"
+    link_sign="4709"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.71"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate="1200"
+    link_data_bit="5"
+    link_stop_position="1"
+    link_check_digit="无校验"
+    link_flow_control="无控制"
+  >
+    <request>
+      <field name="光路标校设置" id="id1779087442586" retention="false" datatype="uint32" value="" display="bit"><field name="光路标校设置" id="id1779087465851" retention="false" datatype="uint32" value="" display="int" bitpos="0" bitlen="32"></field></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

@@ -1,0 +1,49 @@
+<command
+    id="command361780644907007"
+    name="大气与测量重要参数状态包"
+    classname="dqyclzycs"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="3B5F"
+    input_path="项目1,大气与测量分系统,大气主控制器"
+    byte="940"
+    timestamp="1780644907007"
+    type="专用指令"
+    sign="9709"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.151"
+    receive_port="8000"
+    serial_name=""
+    baud_rate="1200"
+    data_bit="5"
+    stop_position="1"
+    check_digit="无校验"
+    flow_control="无控制"
+
+    link_app="项目1,综合实时控制分系统,综合实时控制软件"
+    link_type="发"
+    link_sign="B09"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.11"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="时间戳" id="id1779255392346" retention="false" datatype="uint64" value="" display="int"></field><field name="方位角" id="id1779255394290" retention="false" datatype="float" display="float" value="" enum="" uint="°"></field><field name="仰角" id="id1779255394442" retention="false" datatype="float" display="float" value="" uint="°"></field><field name="透过率（1049-1080nm）" id="id1779255394578" retention="false" datatype="float" display="float" value="" uint="%"></field><field name="透过率（1030nm）" id="id1779255394731" retention="false" datatype="float" display="float" value="" uint="%"></field><field name="透过率（589nm）" id="id1779255394866" retention="false" datatype="float" display="float" value="" uint="%"></field><field name="相干长度" id="id1779255395010" retention="false" datatype="float" display="float" value="" uint="cm"></field><field name="气溶胶消光廓线-高度数量" id="id1779255953362" retention="false" datatype="uint32" value="30" display="int"></field><field name="气溶胶消光廓线-高度数组" id="id1779255395154" retention="false" display="array" datatype="uint32" value="30" uint=""><field name="高度" id="id1779256009890" retention="false" uint="km" datatype="float" display="float" value=""></field></field><field name="消光系数气溶胶消光廓线-消光系数数量" id="id1779255936530" retention="false" datatype="uint32" value="30" display="int"></field><field name="气溶胶消光廓线-消光系数数组" id="id1779255395298" retention="false" display="array" datatype="uint32" value="30" uint=""><field name="消光系数" id="id1779256008635" retention="false" uint="km-1" datatype="float" display="float" value=""></field></field><field name="风廓线-高度数量" id="id1779255954002" retention="false" datatype="uint32" value="30" display="int"></field><field name="风廓线-高度数组" id="id1779255395442" retention="false" display="array" datatype="uint32" value="30" uint=""><field name="高度" id="id1779256007594" retention="false" uint="km" datatype="float" display="float" value=""></field></field><field name="风廓线-风向数量" id="id1779255953538" retention="false" datatype="uint32" value="30" display="int"></field><field name="风廓线-风向数组" id="id1779255395586" retention="false" display="array" datatype="uint32" value="30" uint=""><field name="风向" id="id1779256006882" retention="false" uint="°" datatype="float" display="float" value=""></field></field><field name="风廓线-风速数量" id="id1779255947874" retention="false" datatype="uint32" value="30" display="int"></field><field name="风廓线-风速数组" id="id1779255395730" retention="false" display="array" datatype="uint32" value="30" uint=""><field name="风速" id="id1779256006026" retention="false" uint="m/s" datatype="float" display="float" value=""></field></field><field name="风廓线-风向数量" id="id1779255946107" retention="false" datatype="uint32" value="30" display="int"></field><field name="风廓线-风向数组" id="id1779255395866" retention="false" display="array" datatype="uint32" value="30" uint=""><field name="风向" id="id1779256004635" retention="false" uint="°" datatype="float" display="float" value=""></field></field><field name="风廓线-风速数量" id="id1779255945314" retention="false" datatype="uint32" value="30" display="int"></field><field name="风廓线-风速数组" id="id1779255396010" retention="false" display="array" datatype="uint32" value="30" uint=""><field name="风速" id="id1779256003362" retention="false" uint="m/s" datatype="float" display="float" value=""></field></field><field name="地面温度" id="id1779255396154" retention="false" datatype="float" display="float" value="" uint="℃"></field><field name="地面湿度" id="id1779255505395" retention="false" datatype="float" display="float" value="" uint="%"></field><field name="地面气压" id="id1779255505538" retention="false" datatype="float" display="float" value="" uint="HPa"></field><field name="地面风速" id="id1779255505698" retention="false" datatype="float" display="float" value="" uint="m/s"></field><field name="地面风向" id="id1779255505842" retention="false" datatype="float" display="float" value="" uint="°"></field><field name="地面湍流" id="id1779255505994" retention="false" datatype="float" display="float" value="" uint="m-2/3"></field><field name="地面能见度" id="id1779255506130" retention="false" datatype="float" display="float" value="" uint="km"></field><field name="倒伏状态" id="id1779255506283" retention="false" datatype="uint8" value="" enum="已展开:1;已收回:2;展开中:3;收回中:4" display="int"></field><field name="自检状态" id="id1779255510570" retention="false" datatype="uint8" value="" display="int" enum="不通过:0;通过:1"></field><field name="预留" id="id1779255510722" retention="false" datatype="uint8" value="" display="int" enum=""></field><field name="预留" id="id1779255510874" retention="false" datatype="uint8" value="" display="int"></field><field name="预留" id="id1779255511018" retention="false" datatype="float" display="float" value=""></field><field name="预留" id="id1779255511138" retention="false" datatype="float" display="float" value=""></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

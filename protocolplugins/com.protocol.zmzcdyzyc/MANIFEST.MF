@@ -1,0 +1,7 @@
+﻿Plugin-SymbolicName: com.protocol.zmzcdyzyc
+Plugin-ActivationPolicy: eager
+Plugin-Version: 1.0.0
+Plugin-Name: com.protocol.zmzcdyzyc
+Plugin-Copyright:Inc.
+Plugin-Vendor:
+Require-Plugin: rx.service.eventadmin

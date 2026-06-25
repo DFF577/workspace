@@ -1,0 +1,49 @@
+<command
+    id="command241780644857682"
+    name="照明耦合重要参数数据包"
+    classname="zmohzycss"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="338F"
+    input_path="项目1,照明耦合分系统,照明耦合控制软件"
+    byte="420"
+    timestamp="1780644857682"
+    type="专用指令"
+    sign="8309"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.131"
+    receive_port="8000"
+    serial_name=""
+    baud_rate="1200"
+    data_bit="5"
+    stop_position="1"
+    check_digit="无校验"
+    flow_control="无控制"
+
+    link_app="项目1,综合实时控制分系统,综合实时控制软件"
+    link_type="发"
+    link_sign="B09"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.11"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="时间戳" id="id1779245056292" retention="false" datatype="uint64" value="" display="int"></field><field name="光稳状态" id="id1779245056988" retention="false" datatype="uint16" value="" display="int" enum=""></field><field name="工作状态" id="id1779245057748" retention="false" datatype="uint16" value="" display="enum" enum="空闲:0;自检中:1;导引GY对准标校中:2;照明合成光路对准中:3;粗划圆中:4;精划圆中:5;照明CG中:6;撤收中:7;撤收完成:8"></field><field name="导引GY状态" id="id1779245057916" retention="false" datatype="uint16" value="" display="enum" enum="未CG:0;CG中:1"></field><field name="机上信标JG器状态" id="id1779245058237" retention="false" datatype="uint16" value="" enum="未CG:0;CG中:1" display="enum"></field><field name="照明光功率值" id="id1779245058404" retention="false" datatype="float" display="float" value="" uint="W" enum=""></field><field name="照明光光束质量" id="id1779245058564" retention="false" datatype="float" display="float" value=""></field><field name="共用舱压力" id="id1779245058716" retention="false" datatype="float" display="float" value="" uint="KPa"></field><field name="共用舱粒子数" id="id1779245260428" retention="false" datatype="uint32" value="" display="int" enum=""></field><field name="共用舱温度" id="id1779245260580" retention="false" datatype="float" display="float" value="" uint="℃" enum=""></field><field name="共用舱湿度" id="id1779245260740" retention="false" datatype="float" display="float" value="" uint="%"></field><field name="机上信标温度" id="id1779245260892" retention="false" enum="" datatype="float" display="float" value="" uint="℃"></field><field name="机上信标湿度" id="id1779245261036" retention="false" datatype="float" display="float" value="" uint="%"></field><field name="机上信标光轴坐标X" id="id1779245261204" retention="false" datatype="float" display="float" value="" uint="像素"></field><field name="机上信标光轴坐标Y" id="id1779245261364" retention="false" datatype="float" display="float" value="" uint="像素"></field><field name="机上信标光瞳坐标X" id="id1779245331852" retention="false" datatype="float" display="float" value="" uint="像素"></field><field name="机上信标光瞳坐标Y" id="id1779245332012" retention="false" datatype="float" display="float" value="" uint="像素"></field><field name="合束远场光轴X" id="id1779245332164" retention="false" datatype="float" display="float" value="" uint="像素"></field><field name="合束远场光轴Y" id="id1779245332316" retention="false" datatype="float" display="float" value="" uint="像素"></field><field name="照明光数量" id="id1779246923350" retention="false" datatype="uint32" value="16" display="int" enum=""></field><field name="照明光数组" id="id1779246923917" retention="false" datatype="uint32" value="16" display="array" enum=""><field name="照明光光轴X" id="id1779246976333" retention="false" uint="像素" datatype="float" display="float" value="" enum=""></field><field name="照明光光轴Y" id="id1779246976885" retention="false" uint="像素" datatype="float" display="float" value=""></field></field><field name="舱2（耦合/AO）内通道洁净度(暂时不用)" id="id1779247406781" retention="false" uint="CF" datatype="uint32" value="" display="int" enum=""></field><field name="舱2（耦合/AO）内通道压差(暂时不用)" id="id1779247407214" retention="false" uint="kPa" datatype="int16" value="" display="int" enum=""></field><field name="舱2（耦合/AO）内通道温度(暂时不用)" id="id1779247407365" retention="false" uint="℃" datatype="int16" value="" display="int" enum=""></field><field name="舱2（耦合/AO）内通道湿度(暂时不用)" id="id1779247407558" retention="false" uint="%" datatype="int16" value="" display="int"></field><field name="16路通道（光学舱）对准状态" id="id1779247407862" retention="false" datatype="int16" value="" display="bit" enum=""><field name="2号激光器" id="id1779417032003" retention="false" datatype="uint16" value="" display="int" bitpos="0" bitlen="1"></field><field name="4号激光器" id="id1779417032539" retention="false" datatype="uint16" value="" display="int" bitpos="1" bitlen="1"></field><field name="6号激光器" id="id1779417032979" retention="false" datatype="uint16" value="" display="int" bitpos="2" bitlen="1"></field><field name="8号激光器" id="id1779417035491" retention="false" datatype="uint16" value="" display="int" bitpos="3" bitlen="1"></field><field name="10号激光器" id="id1779417037635" retention="false" datatype="uint16" value="" display="int" bitpos="4" bitlen="1"></field><field name="12号激光器" id="id1779417038283" retention="false" datatype="uint16" value="" display="int" bitpos="5" bitlen="1"></field><field name="14号激光器" id="id1779417040508" retention="false" datatype="uint16" value="" display="int" bitpos="6" bitlen="1"></field><field name="16号激光器" id="id1779417043092" retention="false" datatype="uint16" value="" display="int" bitpos="7" bitlen="1"></field><field name="1号激光器" id="id1779417043491" retention="false" datatype="uint16" value="" display="int" bitpos="8" bitlen="1"></field><field name="3号激光器" id="id1779417047603" retention="false" datatype="uint16" value="" display="int" bitpos="9" bitlen="1"></field><field name="5号激光器" id="id1779417091676" retention="false" datatype="uint16" value="" display="int" bitpos="10" bitlen="1"></field><field name="7号激光器" id="id1779417091979" retention="false" datatype="uint16" value="" display="int" bitpos="11" bitlen="1"></field><field name="9号激光器" id="id1779417092283" retention="false" datatype="uint16" value="" display="int" bitpos="12" bitlen="1"></field><field name="11号激光器" id="id1779417131277" retention="false" datatype="uint16" value="" display="int" bitpos="13" bitlen="1"></field><field name="13号激光器" id="id1779417131459" retention="false" datatype="uint16" value="" display="int" bitpos="14" bitlen="1"></field><field name="15号激光器" id="id1779417131699" retention="false" datatype="uint16" value="" display="int" bitpos="15" bitlen="1"></field></field><field name="气压1" id="id1779247408237" retention="false" uint="kPa" datatype="float" display="float" value=""></field><field name="气压2" id="id1779247408526" retention="false" uint="kPa" datatype="float" display="float" value=""></field><field name="气压3" id="id1779247408965" retention="false" uint="kPa" datatype="float" display="float" value=""></field><field name="气压4" id="id1779247409141" retention="false" uint="kPa" datatype="float" display="float" value="" enum=""></field><field name="照明光偏转角数量" id="id1779247409285" retention="false" datatype="uint32" value="16" display="int"></field><field name="照明光偏转角数组" id="id1779247509008" retention="false" datatype="uint32" value="16" display="array"><field name="照明光X向偏转角" id="id1779247566263" retention="false" datatype="float" display="float" value="" uint="urad"></field><field name="照明光Y向偏转角" id="id1779247629726" retention="false" datatype="float" display="float" value="" uint="urad"></field></field><field name="偏振舱1-1热像仪温度" id="id1779247671399" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱2-1热像仪温度" id="id1779247671742" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱2-2热像仪温度" id="id1779247671910" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱3-1热像仪温度" id="id1779247674358" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱3-2热像仪温度" id="id1779247674526" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱4-1热像仪温度" id="id1779247674670" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱5-1热像仪温度" id="id1779247674821" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱6-1热像仪温度" id="id1779247674973" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱6-2热像仪温度" id="id1779247675134" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱7-1热像仪温度" id="id1779247675277" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱7-2热像仪温度" id="id1779247767358" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="舱8-1热像仪温度" id="id1779247767517" retention="false" uint="℃" datatype="float" display="float" value=""></field><field name="偏振舱温度异常数量" id="id1779247787998" retention="false" datatype="uint32" value="" display="int" uint="个"></field><field name="衰减切换档位状态" id="id1779247788157" retention="false" datatype="uint32" value="" display="int" enum=""></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

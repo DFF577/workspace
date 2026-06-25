@@ -1,0 +1,49 @@
+<command
+    id="command221780644848264"
+    name="分系统上下电控制"
+    classname="fxtsxdkz"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="46E6"
+    input_path="项目1,综合实时控制分系统,综合实时控制软件"
+    byte="4"
+    timestamp="1780644848264"
+    type="专用指令"
+    sign="B09"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.11"
+    receive_port="8000"
+    serial_name=""
+    baud_rate=""
+    data_bit=""
+    stop_position=""
+    check_digit=""
+    flow_control=""
+
+    link_app="项目1,照明载车电源分系统,照明载车电源软件"
+    link_type="发"
+    link_sign="B509"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.181"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate="1200"
+    link_data_bit="5"
+    link_stop_position="1"
+    link_check_digit="无校验"
+    link_flow_control="无控制"
+  >
+    <request>
+      <field name="分系统上下电控制" id="id1778728623486" retention="false" datatype="uint32" value="" display="bit"><field name="控制目标" id="id1778728641231" retention="false" datatype="uint8" value="" display="int" bitpos="0" bitlen="8"></field><field name="控制动作" id="id1778728641413" retention="false" datatype="uint8" value="" display="int" bitpos="8" bitlen="8"></field></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

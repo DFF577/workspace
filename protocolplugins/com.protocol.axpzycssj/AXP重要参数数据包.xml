@@ -1,0 +1,49 @@
+<command
+    id="command291780644883687"
+    name="AXP重要参数数据包"
+    classname="axpzycssj"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="1C1F"
+    input_path="项目1,照明捕获跟踪发射分系统,AXP主控制器"
+    byte="88"
+    timestamp="1780644883687"
+    type="专用指令"
+    sign="4709"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.71"
+    receive_port="8000"
+    serial_name=""
+    baud_rate="1200"
+    data_bit="5"
+    stop_position="1"
+    check_digit="无校验"
+    flow_control="无控制"
+
+    link_app="项目1,综合实时控制分系统,综合实时控制软件"
+    link_type="发"
+    link_sign="B09"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.11"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="时间戳" id="id1779241805498" retention="false" datatype="uint64" value="" display="int" enum=""></field><field name="自检状态" id="id1779241806986" retention="false" datatype="int32" value="" display="enum" enum="自检中:1;自检正常:2; 自检异常:3"></field><field name="操作状态反馈" id="id1779241807138" retention="false" datatype="uint32" value="" display="int"></field><field name="太阳夹角/deg" id="id1779241807290" retention="false" datatype="float" display="float" value=""></field><field name="太阳方位/deg" id="id1779241807450" retention="false" datatype="float" display="float" value=""></field><field name="太阳俯仰/deg" id="id1779241807594" retention="false" datatype="float" display="float" value=""></field><field name="惯导站址高程/米" id="id1779241807754" retention="false" datatype="float" display="float" value=""></field><field name="惯导站址：东经/deg" id="id1779241807907" retention="false" datatype="float" display="float" value=""></field><field name="站址：北纬/deg" id="id1779241808050" retention="false" datatype="float" display="float" value=""></field><field name="惯导姿态航向角/deg" id="id1779241808187" retention="false" datatype="float" display="float" value=""></field><field name="姿态纵摇角/deg" id="id1779241808330" retention="false" datatype="float" display="float" value=""></field><field name="姿态横摇角/deg" id="id1779241893715" retention="false" datatype="float" display="float" value=""></field><field name="天光强度" id="id1779241893858" retention="false" datatype="uint16" value="" display="int" enum="" uint="W" accuracy="0.1" step="0.1"></field><field name="是否具备CG条件" id="id1779241894011" retention="false" datatype="uint8" value="" display="int"></field><field name="AXP舱内通道环控达标" id="id1779241894170" retention="false" datatype="uint8" value="" display="int"></field><field name="次镜调焦AO参数" id="id1779241894322" retention="false" datatype="float" display="float" value=""></field><field name="舱3（AXP）内通道洁净度" id="id1779241894466" retention="false" datatype="uint32" value="" display="int" uint="CF"></field><field name="舱3（AXP）内部压力" id="id1779241939050" retention="false" datatype="int16" value="" display="int" uint="KPa" accuracy="0.1" step="0.1"></field><field name="舱3（AXP）外部压力" id="id1779241939226" retention="false" datatype="int16" value="" display="int" uint="KPa" accuracy="0.1" step="0.1"></field><field name="舱3（AXP）内通道温度" id="id1779241959098" retention="false" datatype="int16" value="" display="int" uint="℃" accuracy="0.1" step="0.1"></field><field name="舱3（AXP）内通道湿度" id="id1779241959459" retention="false" datatype="int16" value="" display="int" uint="℃" accuracy="0.1" step="0.1"></field><field name="光稳镜脱靶量X（urad）" id="id1779241959611" retention="false" datatype="float" display="float" value=""></field><field name="光稳镜脱靶量Y（urad）" id="id1779241959770" retention="false" datatype="float" display="float" value=""></field><field name="电磁阀状态" id="id1779241959922" retention="false" datatype="int32" value="" enum="关闭:0;打开:1" display="enum"></field><field name="FTV滤光片档位" id="id1779241960066" retention="false" datatype="uint8" value="" display="int"></field><field name="FIR滤光片档位" id="id1779241960226" retention="false" datatype="uint8" value="" display="int"></field><field name="CTV滤光片档位" id="id1779241960379" retention="false" datatype="uint8" value="" display="int"></field><field name="CIR滤光片档位" id="id1779241960538" retention="false" datatype="uint8" value="" display="int"></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

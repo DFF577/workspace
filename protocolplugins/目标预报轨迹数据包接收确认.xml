@@ -1,0 +1,49 @@
+<command
+    id="command311780644888839"
+    name="目标预报轨迹数据包接收确认"
+    classname="mbybgjsjb"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="1BC9"
+    input_path="项目1,照明捕获跟踪发射分系统,AXP主控制器"
+    byte="4"
+    timestamp="1780644888839"
+    type="专用指令"
+    sign="4709"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.71"
+    receive_port="8000"
+    serial_name=""
+    baud_rate="1200"
+    data_bit="5"
+    stop_position="1"
+    check_digit="无校验"
+    flow_control="无控制"
+
+    link_app="项目1,综合实时控制分系统,综合实时控制软件"
+    link_type="发"
+    link_sign="B09"
+    link_receive_type="单播"
+    link_receive_ip="192.168.9.11"
+    link_receive_port="8000"
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="接收轨道数据包序号" id="id1779159785513" retention="false" datatype="uint16" value="" display="int"></field><field name="是否需要重发" id="id1779159796633" retention="false" datatype="uint16" value="" display="int"></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>

@@ -1,0 +1,49 @@
+<command
+    id="command51780644804207"
+    name="小流程通知"
+    classname="xlctz"
+    head="SD03InterfaceControlProtocol.xml"
+    commandcode="41B"
+    input_path="项目1,综合实时控制分系统,综合实时控制软件"
+    byte="4"
+    timestamp="1780644804207"
+    type="通用指令"
+    sign="B09"
+    communication_type="UDP单播"
+
+    result_id=""
+    result_value=""
+
+    receive_type="单播"
+    receive_ip="192.168.9.11"
+    receive_port="8000"
+    serial_name=""
+    baud_rate=""
+    data_bit=""
+    stop_position=""
+    check_digit=""
+    flow_control=""
+
+    link_app=""
+    link_type=""
+    link_sign=""
+    link_receive_type=""
+    link_receive_ip=""
+    link_receive_port=""
+    link_serial_name=""
+    link_baud_rate=""
+    link_data_bit=""
+    link_stop_position=""
+    link_check_digit=""
+    link_flow_control=""
+  >
+    <request>
+      <field name="小流程通知" id="id1778738671199" retention="false" datatype="uint32" value="" display="bit"><field name="调光子流程标识" id="id1778738729672" retention="false" datatype="uint16" value="" display="int" bitpos="0" bitlen="16"></field><field name="流程操作" id="id1778738729958" retention="false" datatype="uint16" value="" display="int" bitpos="16" bitlen="16"></field></field>
+    </request>
+    <response>
+      
+    </response>
+    <result>
+      
+    </result>
+  </command>
