@@ -1,0 +1,8 @@
+<protocol name="SD03InterfaceControlProtocol" type="proA">
+    <head>
+      <field name="protocolName" id="id17788240028040" display="string" datatype="string" retention="false" enum="" length="8" value="SD030000"></field><field name="dataLength" id="id17788240028041" display="int" datatype="uint16" retention="false" length="2"></field><field name="sid" id="sid" display="hex" datatype="uint16" enum="" retention="false" length="2"></field><field name="rid" id="rid" display="hex" datatype="uint16" retention="false" length="2"></field><field name="num" id="num" display="int" datatype="uint16" retention="false" length="2"></field><field name="rand" id="rand" retention="false" datatype="uint16" display="int" length="2"></field><field name="cmdcode" id="cmdcode" display="hex" datatype="uint16" retention="false" length="2"></field><field name="ack" id="ack" display="enum" datatype="uint8" retention="false" enum="不回复:0;需要上报响应:1;上报执行结果:2" length="1"></field><field name="isack" id="isack" display="enum" datatype="uint8" retention="false" enum="自己发送:0;指令响应:1;执行结果:2" length="1"></field>
+    </head>
+    <tail>
+      <field name="CheckSum" id="id17788240028049" retention="false" datatype="uint32" display="int" length="4" enum=""></field>
+    </tail>
+  </protocol>
